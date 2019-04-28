@@ -11,7 +11,13 @@ $but_ani = $XE.new({
     a: "AT0% w:0; AT100% w:100%;",
     m: "forwards"
 });
+$but_cont = $but_ani.apply("#but");
 ```
 ### The Controls:
+The Developers of axe made sure they provided adequate and favourable controls for axe to perform magnificently. With axe you can PAUSE, PLAY, RESUME, RESTART, END animations even not created with axe. Examples below:
+```
+$but_cont.start();
+$but_cont.end();
+```
 ### The Easy-axe:
 ### The Moments:
