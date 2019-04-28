@@ -28,6 +28,6 @@ cnf = easy.apply(".test");
 ### The Moments:
 The Example for the core above can't be complete without axe moments. AXE moment is a way to automatically specify when animations start, end, pause, play or restart. Completing the axe-core example above:
 ```
-$but_cont.moment("restart, mouseover, .test");
-$but_cont.moment("end, mouseout, .test");
+$but_cont.moment("restart, mouseover");
+$but_cont.moment("end, mouseout");
 ```
