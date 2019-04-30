@@ -1,5 +1,5 @@
 Let us now explain in detail how to create animations.
-#### For JAVASCRIPT lovers:
+## For JAVASCRIPT lovers:
 
 ```
 <div id="axe-test">Testing AXE</div>
@@ -36,30 +36,29 @@ A javascript Object, the heart of the animation. It Requires 3 compulsory proper
     anim.apply("#axe-test");
 </script>
 ```
+## For HTML lovers:
+```
+<div id="axe-test"
+    axe-t="0.5"
+    axe-n="axe-test"
+    axe-a="AT0 `o:0 AT0.5 `o:1 " axe-start>
+    Testing AXE
+</div>
+```
+Create an host element and bind it with its animation. This Mode Requires 3 compulsory element attributes:
+- axe-t - animation-duration, 
+- axe-n - animation-name, 
+- axe-a - animation-keyframes-sequence;
+5 optional properties:
+- axe-d - animation-delay, 
+- axe-m - animation-fillmode, 
+- axe-f - animation-timing-function, 
+- axe-z - animation-direction, 
+- axe-i - animation-iteration-count;
 
-	For HTML lovers:
+`axe-start` an html attribute saying whether to automatically start the animation or wait for a command
 
-		<div id="axe-test"
-			a-t="0.5" a-n="axe-test"
-			"a"="AT0 `o:0 AT0.5 `o:1 " init>
-			Testing AXE
-		</div>
-
-		-- Create an host element and bind it with its animation --
-
-	    -- This Mode Requires 3 compulsory element attributes:
-	    		axe-t - animation-duration, 
-	    		axe-n - animation-name, 
-	    		axe-a - animation-keyframes-sequence;
-	    	5 optional properties:
-	    		axe-d - animation-delay, 
-	    		axe-m - animation-fillmode, 
-	    		axe-f - animation-timing-function, 
-	    		axe-z - animation-direction, 
-	    		axe-i - animation-iteration-count;
-	    -- `init` an html attribute saying whether to automatically start the animation or wait for a command
-
-	animation-keyframes-sequence
+### animation-keyframes-sequence
 	
 		This is more like a css keyframe code but in a minified way.
 
