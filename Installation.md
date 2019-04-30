@@ -9,5 +9,10 @@ Check if installed, place before `</body>`
 
 ```<div id="axe-test">Testing AXE</div>
 <script>
-	AXE("#axe-test", {"t": "0.5", "n": "axe-test", "a": "AT0 `o:0 AT0.5 `o:1 "}, true);
+$axe = $XE.$({
+    t: 0.5,
+    n: "axe-test",
+    a: "AT0 o:0; AT0.5 o:1;"
+});
+$axe.apply("#axe-test");
 </script>```
