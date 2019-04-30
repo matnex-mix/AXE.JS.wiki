@@ -4,7 +4,7 @@ Let us now explain in detail how to create animations.
 ```
 <div id="axe-test">Testing AXE</div>
 ```
-#### Create an Element That will host the animation
+Creates an Element That will host the animation
 ```
 <script>
     anim = $XE.$({
@@ -24,7 +24,7 @@ Let us now explain in detail how to create animations.
 A javascript Object, the heart of the animation. It Requires 3 compulsory properties:
 - t - animation-duration, 
 - n - animation-name, 
-- a - animation-keyframes-sequence;
+- a - animation-keyframes-sequence
 5 optional properties:
 - d - animation-delay, 
 - m - animation-fillmode, 
@@ -48,52 +48,48 @@ A javascript Object, the heart of the animation. It Requires 3 compulsory proper
 Create an host element and bind it with its animation. This Mode Requires 3 compulsory element attributes:
 - axe-t - animation-duration, 
 - axe-n - animation-name, 
-- axe-a - animation-keyframes-sequence;
+- axe-a - animation-keyframes-sequence
 5 optional properties:
 - axe-d - animation-delay, 
 - axe-m - animation-fillmode, 
 - axe-f - animation-timing-function, 
 - axe-z - animation-direction, 
 - axe-i - animation-iteration-count;
-
-`axe-start` an html attribute saying whether to automatically start the animation or wait for a command
+`axe-start` an html attribute saying whether to automatically start the animation or wait for a command.
 
 ### animation-keyframes-sequence
-	
-		This is more like a css keyframe code but in a minified way.
+This is more like a css keyframe code but in a minified way.
 
-		In CSS: for blinking text
+##### In CSS: for blinking text
+```
+@keyframes text-blinking {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+```
+##### In AXE: 
 
-		@keyframes text-blinking {
+```
+AT0 o: 0; AT1 o:1;
+```
 
-			from {
-				opacity: 0;
-			}
-			to {
-				opacity: 1;
-			}
-
-		}
-
-		In AXE: 
-
-		AT0 `o: 0; AT1 `o:1; END
-
---- Creating An Animation 2 ---
-
-Explaining (animation-keyframes-sequence)
-
+### Creating An Animation (Part 2)
+#### Explaining (animation-keyframes-sequence)
 AXE was built to also reduce the pain of writing animations keyframes, in other words, all AXE keyframes are compiled into the original CSS keyframes.
 
-It starts by defining the timings instead of percentages: (AT0) `o: 0; (AT1) `o:1; END
+It starts by defining the timings or percentages (with %): `(AT0) o: 0; (AT1%) o:1;`
 
-The words surrounded by brackets are the timings. A timing is created by appending the time the CSS should happen after the capital AT thus, valid timings are illustrated below:
-
+The words surrounded by brackets are the timings or percentages. A timing is created by appending the time or percentage the CSS should happen after the capital 'AT' but in the case of percentages the '%' is added thus, valid timings are illustrated below:
+```
 AT0: (start the CSS at 0s)
 AT1.56 (start the CSS at 1.56s)
-
-After the animation timings comes the CSS styles to add for that timing: AT0 (`o: 0;) AT1 (`o:1;) END
-
+AT2.05% (start the CSS at 2.05% of the animation duration)
+```
+After the animation timings comes the CSS styles to add for that timing: `AT0 (o: 0;) AT1% (o:1;)`.
 The bracketed words are the CSS styles to apply at the corresponding timing thus, AT0 `o: 0; compiles to 0% { opacity: 0; } in the real CSS Keyframes.
 
 The CSS property can be formed like:
