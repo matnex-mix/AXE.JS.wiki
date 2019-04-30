@@ -57,6 +57,7 @@ Create an host element and bind it with its animation. This Mode Requires 3 comp
 - axe-f - animation-timing-function, 
 - axe-z - animation-direction, 
 - axe-i - animation-iteration-count;
+
 `axe-start` an html attribute saying whether to automatically start the animation or wait for a command.
 
 ### animation-keyframes-sequence
@@ -109,5 +110,7 @@ or
 ```
 AT2 m: 5px; t: s-1.5;
 ```
-Both would yield same results
+Both would yield same result.
+
+
 ***The list of accepted property shortcodes can be viewed in the references***
