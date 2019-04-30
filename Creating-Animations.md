@@ -74,7 +74,7 @@ This is more like a css keyframe code but in a minified way.
 ##### In AXE: 
 
 ```
-AT0 o: 0; AT1 o:1;
+AT0 o: 0; AT100% o:1;
 ```
 
 ### Creating An Animation (Part 2)
@@ -89,27 +89,23 @@ AT0: (start the CSS at 0s)
 AT1.56 (start the CSS at 1.56s)
 AT2.05% (start the CSS at 2.05% of the animation duration)
 ```
-After the animation timings comes the CSS styles to add for that timing: `AT0 (o: 0;) AT1% (o:1;)`.
-The bracketed words are the CSS styles to apply at the corresponding timing thus, AT0 `o: 0; compiles to 0% { opacity: 0; } in the real CSS Keyframes.
-
+After the animation timings comes the CSS styles to add for that timing: `AT0 (o: 0;) AT1% (o:1;)`
+The bracketed words are the CSS styles to apply at the corresponding timing thus, `AT0 `o: 0;` compiles to `0% { opacity: 0; }` in the real CSS Keyframes.
 The CSS property can be formed like:
-
-`property-shortcode: property-value;
-
+```
+property-shortcode: property-value;
+```
 or if its a transform-property
-
-t: transform-type(transform-value)
-
-The list of accepted property shortcodes can be viewed here
-
+```
+t: transform-shorthand-transform-value transform-shorthand-transform-value
+```
 For example to style the margin and scale at 2s would be:
-
-AT2.0 `m: 5; t: s1.5;
-
+```
+AT2.0 m: 5; t: s-1.5;
+```
 or
-
-AT2 `m: 5px; t: s1.5; END
-
-Both yield same results.
-
------- Animation Controls ------
+```
+AT2 `m: 5px; t: s1.5;
+```
+Both would yield same results.
+***The list of accepted property shortcodes can be viewed in the references***
