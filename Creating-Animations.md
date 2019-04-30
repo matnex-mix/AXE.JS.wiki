@@ -25,6 +25,7 @@ A javascript Object, the heart of the animation. It Requires 3 compulsory proper
 - t - animation-duration, 
 - n - animation-name, 
 - a - animation-keyframes-sequence
+
 5 optional properties:
 - d - animation-delay, 
 - m - animation-fillmode, 
@@ -49,6 +50,7 @@ Create an host element and bind it with its animation. This Mode Requires 3 comp
 - axe-t - animation-duration, 
 - axe-n - animation-name, 
 - axe-a - animation-keyframes-sequence
+
 5 optional properties:
 - axe-d - animation-delay, 
 - axe-m - animation-fillmode, 
@@ -90,7 +92,7 @@ AT1.56 (start the CSS at 1.56s)
 AT2.05% (start the CSS at 2.05% of the animation duration)
 ```
 After the animation timings comes the CSS styles to add for that timing: `AT0 (o: 0;) AT1% (o:1;)`
-The bracketed words are the CSS styles to apply at the corresponding timing thus, `AT0 `o: 0;` compiles to `0% { opacity: 0; }` in the real CSS Keyframes.
+The bracketed words are the CSS styles to apply at the corresponding timing thus, `AT0 o: 0;` compiles to `0% { opacity: 0; }` in the real CSS Keyframes.
 The CSS property can be formed like:
 ```
 property-shortcode: property-value;
@@ -105,7 +107,7 @@ AT2.0 m: 5; t: s-1.5;
 ```
 or
 ```
-AT2 `m: 5px; t: s1.5;
+AT2 m: 5px; t: s-1.5;
 ```
-Both would yield same results.
+Both would yield same results
 ***The list of accepted property shortcodes can be viewed in the references***
