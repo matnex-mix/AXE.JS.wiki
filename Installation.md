@@ -4,7 +4,7 @@
 ### Through CND:
 Add this between the `<head>` tags
 ```
-<script src="http://axe.framework.js/use/axe-VERSION-NUMBER-/-TYPE-.js"></script>
+<script src="http://code.mjmltd.com.ng/axe/axe-VERSION-NUMBER-/-TYPE-.js"></script>
 ```
 The -TYPE- can be (axe-html, axe-easy or axe).
 
