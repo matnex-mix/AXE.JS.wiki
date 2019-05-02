@@ -1,4 +1,5 @@
 ***Note that this list are the built-in AXE.JS properties you can add your own (see how)***
+
 |CSS property|AXE.JS property|
 |--- |--- |
 |background|bg|
