@@ -1,6 +1,5 @@
-This installation can't work yet we have no release of AXE.JS
 ### Through NPM:
-```npm install axe.js@-VERSION-NUMBER-```
+```npm install axe-light```
 
 ### Through CND:
 Add this between the `<head>` tags
