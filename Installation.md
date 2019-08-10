@@ -7,6 +7,11 @@ Add this between the `<head>` tags
 <script src="http://code.mjmltd.com.ng/axe/axe-VERSION-NUMBER-/-TYPE-.js"></script>
 ```
 The -TYPE- can be (axe-html, axe-easy or axe).
+or
+```
+<script src="http://code.mjmltd.com.ng/axe/@axe/-TYPE-.js"></script>
+```
+For latest version
 
 Check if installed, place before `</body>`
 
