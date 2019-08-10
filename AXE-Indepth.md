@@ -4,7 +4,7 @@ AXE has 3 modes:
 ### The Core:
 It takes an object as argument when you call the function and comiles the elements of this object into completely css form. The keyframes for axe is written somewhat like css keyframes but in an abridged manner so making the time for writing animations lesser. Below is an example of axe core: An hoverable Button.
 ```
-but_ani = $XE.new({
+but_ani = $XE.$({
     t: .2,
     n: "popover",
     pseudo: "after",
